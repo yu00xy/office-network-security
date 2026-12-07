@@ -86,17 +86,12 @@ Communication between different departments was restricted as intended.
 I captured screenshots of the configurations and connectivity tests to document the results.
 
 6. Tools Used
-
 Cisco Packet Tracer
-
 Ubuntu Linux
-
 Cisco IOS Command Line Interface (CLI)
 
 7. What I Learned
 
 This project gave me an opportunity to practise network configuration instead of just learning the concepts theoretically.
-
 I got hands-on experience with VLANs, DHCP, IP addressing, router-on-a-stick, ACLs and basic network troubleshooting.
-
 I also learned how different network components work together when building a small office network.
